@@ -72,3 +72,18 @@ licenses.
 
 The Python packages the server installs (listed in requirements.txt) are separate
 works under their own licenses.
+
+Fork modifications
+===================
+
+This repository is a fork of https://github.com/maximem-ai/maximem_synap_core
+(Apache License 2.0), maintained by tanbopiao. Modifications (2026):
+
+- references/maximem_event_anchor_reference.py — reference implementation of an
+  event-anchored, four-dimensional memory ledger (time, space, causality,
+  attributes), proposed upstream via PR #75.
+- synap/cloud/application/sdk_api/core_browser.py — client-scoping applied to
+  the Core browser read queries, proposed upstream via PR #75.
+
+Everything not listed above is unchanged from upstream. Upstream retains all
+credit and copyright for Synap Core.
