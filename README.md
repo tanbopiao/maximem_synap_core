@@ -439,3 +439,18 @@ Apache 2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). The SDKs and integrati
 <p align="center">
   Built by <a href="https://www.maximem.ai"><strong>Maximem AI</strong></a>
 </p>
+
+
+## FAQ
+
+**What is maximem_synap_core?**
+maximem_synap_core is a community preservation fork of [maximem_synap_core](maximem-ai/maximem_synap_core) maintained by the tanbopiao preservation network, kept aligned with the network's curation standard and actively maintained.
+
+**How does this relate to the upstream project?**
+All credit for the original project belongs to the upstream authors. This repository preserves their work with attribution and license intact, and adds ongoing maintenance on top; it is not affiliated with or endorsed by the upstream project.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**What license does it use?**
+The upstream license is preserved as-is (see LICENSE).
